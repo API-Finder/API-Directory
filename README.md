@@ -142,4 +142,4 @@ No servers to manage. No code to write. No proxies to configure.
 
 *This directory is updated regularly. Found a tool you love? Star this repo!*
 
-*Directory contains 26,000+ actors. [Sign up for Apify](https://www.apify.com/?fpr=97nrp4) to start automating today.*
+*Directory contains 26,000+ actors. [Sign up for Apify](https://www.apify.com/?fpr=97nrp4) to start automating today!*
